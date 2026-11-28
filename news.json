@@ -1,0 +1,46 @@
+{
+  "date": "28 Nov 2026",
+  "updated": "2026-11-28",
+  "items": [
+    {
+      "tag": "INDIA",
+      "h": "Sensex and Nifty slip at the open after a two-day rally",
+      "s": "Profit-taking in big IT names and HDFC Bank pulled benchmarks lower on 27 Nov. The Sensex opened about 235 points down near 84,093.",
+      "lens": "Quant lens: mean reversion. After a run-up, some investors sell to lock in gains.",
+      "src": "PTI via ETV Bharat, India TV",
+      "url": "https://www.indiatvnews.com/business/markets/27-november-2026-stock-market-updates-sensex-drops-235-points-nifty-holds-25-800-titan-top-gainer-it-stock-tcs-infosys-hcl-fall-2026-11-27-1060495"
+    },
+    {
+      "tag": "INDIA",
+      "h": "Listed companies on the BSE cross ₹500 lakh crore in total value",
+      "s": "A broad rally and new listings pushed the combined market value past that mark for the first time, according to Kotak Neo’s market wrap.",
+      "lens": "Quant lens: market cap = share price × number of shares. Adding it up across companies gives the size of the whole market.",
+      "src": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-and-nifty-close-higher-as-bull-run-continues/"
+    },
+    {
+      "tag": "INDIA",
+      "h": "Sensex jumps nearly 1,000 points in a single session on 19 Nov",
+      "s": "The Sensex closed at 83,021.75, up about 1.21%, as buyers returned to Dalal Street.",
+      "lens": "Quant lens: a daily return. (new − old) ÷ old. A 1.21% day is a good one.",
+      "src": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-19-november-2026-sensex-nifty-end-higher-as-bulls-return-to-dalal-street/"
+    },
+    {
+      "tag": "INDIA",
+      "h": "Lower crude and foreign buying lift markets on 17 Nov",
+      "s": "The Sensex closed at 82,532, up 0.52%, helped by easing oil prices and strong buying by foreign investors.",
+      "lens": "Quant lens: risk factors. Oil prices and money flows can move many stocks at once.",
+      "src": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-end-higher-as-crude-prices-fall-and-fii-buying-rises"
+    },
+    {
+      "tag": "GLOBAL",
+      "h": "Brent crude trades near $96.50 a barrel",
+      "s": "PTI reported the global oil benchmark at about $96.50 on 27 Nov, a level that keeps inflation and import-bill worries alive.",
+      "lens": "Quant lens: commodity risk. Oil is a risk factor that touches airlines, inflation and interest rates together.",
+      "src": "PTI via ETV Bharat",
+      "url": "https://www.etvbharat.com/en/business/stock-market-on-november-27-2026-bse-sensex-nse-nifty-crude-oil-prices-fii-buying-enn26112701094"
+    }
+  ]
+}
